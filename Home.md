@@ -18,7 +18,7 @@ Welcome to the Proposition wiki!
 * [[Proposition::arrays()]]
 * [[Proposition::fixedLengthArrays()]]
 * [[Proposition::arraySchema()]]
-* [[Proposition::anything()]]
+* [[Proposition::stream()]]
 * [[Proposition::bools()]]
 * [[Proposition::chooseFrom()]]
 * [[Proposition::garbage()]]
@@ -38,6 +38,6 @@ Welcome to the Proposition wiki!
 
 ## Meta-generators
 
-* [[Proposition::stream()]]
+* [[Proposition::anything()]]
 * [[Proposition::combine()]]
 * [[Proposition::reshuffle()]]
