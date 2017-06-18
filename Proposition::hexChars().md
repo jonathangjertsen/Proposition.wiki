@@ -1,3 +1,9 @@
+## Syntax
+
+    $proposition->given(Proposition::hexChars($lowercase = false));
+
+Provides a stream of hex chars. If `$lowercase` is true, the numbers 10-15 are represented as a-f, otherwise they are represented as A-F.
+
 ## String generator overview
 
 ### Char generators
