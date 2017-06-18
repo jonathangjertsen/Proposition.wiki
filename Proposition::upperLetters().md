@@ -1,3 +1,9 @@
+## Syntax
+
+    $proposition->given(Proposition::upperLetters());
+
+Provides a stream of uppercase letters.
+
 ## String generator overview
 
 ### Char generators
