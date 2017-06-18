@@ -6,46 +6,46 @@ Welcome to the Proposition wiki!
 
 ## Main functionality
 
-* [[given()]]
-* [[call()]]
+* [[Proposition::given()]]
+* [[Proposition::call()]]
 
 ## Generators covering common use-cases
 ### [[Number generators|Number generator overview]]
-  * [[integers()]] (or the alias [[ints()]])
-  * [[integerRange()]] (or the alias [[intRange()]])
-  * [[everyInteger()]] (or the alias [[everyInt()]])
-  * [[floats()]]
-  * [[floatRange()]]
-  * [[bools()]]
+  * [[Proposition::integers()]] (or the alias [[Proposition::ints()]])
+  * [[Proposition::integerRange()]] (or the alias [[Proposition::intRange()]])
+  * [[Proposition::everyInteger()]] (or the alias [[Proposition::everyInt()]])
+  * [[Proposition::floats()]]
+  * [[Proposition::floatRange()]]
+  * [[Proposition::bools()]]
 
 ### [[Char and string generators|String generator overview]]
-  * [[chars()]] and [[asciiStrings()]]
-  * [[unicodeChars()]] and [[unicodeStrings()]]
-  * [[letters()]] and [[letterStrings()]]
-  * [[lowerLetters()]] and [[lowerStrings()]]
-  * [[upperLetters()]] and [[upperStrings()]]
-  * [[numerics()]] and [[numericStrings()]]
-  * [[alphanumerics()]] and [[alphanumericStrings()]]
-  * [[hexChars()]] and [[hexStrings()]]
-  * [[base64Chars()]] and [[base64Strings()]]
-  * [[charsFromCharset()]] and [[stringsFromCharset()]]
+  * [[Proposition::chars()]] and [[Proposition::asciiStrings()]]
+  * [[Proposition::unicodeChars()]] and [[Proposition::unicodeStrings()]]
+  * [[Proposition::letters()]] and [[Proposition::letterStrings()]]
+  * [[Proposition::lowerLetters()]] and [[Proposition::lowerStrings()]]
+  * [[Proposition::upperLetters()]] and [[Proposition::upperStrings()]]
+  * [[Proposition::numerics()]] and [[Proposition::numericStrings()]]
+  * [[Proposition::alphanumerics()]] and [[Proposition::alphanumericStrings()]]
+  * [[Proposition::hexChars()]] and [[Proposition::hexStrings()]]
+  * [[Proposition::base64Chars()]] and [[Proposition::base64Strings()]]
+  * [[Proposition::charsFromCharset()]] and [[Proposition::stringsFromCharset()]]
 ### [[Array generators|Array generator overview]]
-  * [[arrays()]]
-  * [[fixedLengthArrays()]]
-  * [[arraySchema()]]
+  * [[Proposition::arrays()]]
+  * [[Proposition::fixedLengthArrays()]]
+  * [[Proposition::arraySchema()]]
 ### [[Generating values from an array|Generating values from an array]]
-  * [[chooseFrom()]]
-  * [[cycleThrough()]]
+  * [[Proposition::chooseFrom()]]
+  * [[Proposition::cycleThrough()]]
 ### [[Customized generators|Customized generator overview]]
-  * [[stream()]]
-  * [[combine()]]
-  * [[weightedCombine()]]
-  * [[reshuffle()]]
+  * [[Proposition::stream()]]
+  * [[Proposition::combine()]]
+  * [[Proposition::weightedCombine()]]
+  * [[Proposition::reshuffle()]]
 ### [[Fuzzing (stress testing)|Fuzzing overview]]
-  * [[anything()]]
-  * [[accidents()]]
-  * [[garbage()]]
-  * [[evilStrings()]]
+  * [[Proposition::anything()]]
+  * [[Proposition::accidents()]]
+  * [[Proposition::garbage()]]
+  * [[Proposition::evilStrings()]]
 
 
 
