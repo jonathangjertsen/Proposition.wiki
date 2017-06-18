@@ -11,8 +11,9 @@ Welcome to the Proposition wiki!
 
 ## Generators covering common use-cases
 
-* [[Proposition::integers()]]
-* [[Proposition::integerRange()]]
+* [[Proposition::integers()]] (or the alias [[Proposition::ints()]])
+* [[Proposition::integerRange()]] (or the alias [[Proposition::intRange()]])
+* [[Proposition::everyInteger()]] (or the alias [[Proposition::everyInt()]])
 * [[Proposition::floats()]]
 * [[Proposition::floatRange()]]
 * [[Proposition::arrays()]]
