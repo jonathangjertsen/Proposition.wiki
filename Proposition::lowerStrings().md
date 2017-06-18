@@ -1,3 +1,9 @@
+## Syntax
+
+    $proposition->given(Proposition::lowerStrings($max_len);
+
+Provides a stream of lowercase strings up to a length of `$max_len`.
+
 ## String generator overview
 
 ### Char generators
