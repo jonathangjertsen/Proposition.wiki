@@ -1,1 +1,1 @@
-[[Back to home page|Home]]
+[[Table of contenst|Home]] | [[Quick reference]]
