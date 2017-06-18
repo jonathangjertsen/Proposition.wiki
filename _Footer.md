@@ -1,1 +1,1 @@
-[[Table of contenst|Home]] | [[Quick reference]]
+[[Table of contents|Home]] | [[Quick reference]]
