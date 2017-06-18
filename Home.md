@@ -10,7 +10,7 @@ Welcome to the Proposition wiki!
 * [[Proposition::call()]]
 
 ## Generators covering common use-cases
-### [[Number generators]]
+### [[Number generators|Number generator overview]]
   * [[Proposition::integers()]] (or the alias [[Proposition::ints()]])
   * [[Proposition::integerRange()]] (or the alias [[Proposition::intRange()]])
   * [[Proposition::everyInteger()]] (or the alias [[Proposition::everyInt()]])
@@ -29,19 +29,19 @@ Welcome to the Proposition wiki!
   * [[Proposition::hexChars()]] and [[Proposition::hexStrings()]]
   * [[Proposition::base64Chars()]] and [[Proposition::base64Strings()]]
   * [[Proposition::charsFromCharset()]] and [[Proposition::stringsFromCharset()]]
-### [[Array generators]]
+### [[Array generators|Array generator overview]]
   * [[Proposition::arrays()]]
   * [[Proposition::fixedLengthArrays()]]
   * [[Proposition::arraySchema()]]
-### [[Generate values from an array]]
+### [[Generating values from an array|Generating values from an array]]
   * [[Proposition::chooseFrom()]]
   * [[Proposition::cycleThrough()]]
-### [[Customized generators]]
+### [[Customized generators|Customized generator overview]]
   * [[Proposition::stream()]]
   * [[Proposition::combine()]]
   * [[Proposition::weightedCombine()]]
   * [[Proposition::reshuffle()]]
-### [[Stress testing]]
+### [[Fuzzing (stress testing)|Fuzzing overview]]
   * [[Proposition::anything()]]
   * [[Proposition::accidents()]]
   * [[Proposition::garbage()]]
