@@ -25,3 +25,6 @@ This is equivalent to using [[Proposition::combine()]].
 You can of course call `given()` multiple times if you need to. The generators are simply appended one after the
 other.
 
+## Custom generators
+
+You can provide a custom generator as input, as long as it never returns. Often, it is more convenient to use [[Proposition::stream()]] with a callback that returns once.
