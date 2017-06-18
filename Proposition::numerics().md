@@ -1,3 +1,9 @@
+## Syntax
+
+    $proposition->given(Proposition::numerics());
+
+Provides a stream of numeric chars.
+
 ## String generator overview
 
 ### Char generators
