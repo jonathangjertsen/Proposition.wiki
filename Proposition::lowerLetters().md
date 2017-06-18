@@ -1,3 +1,9 @@
+## Syntax
+
+    $proposition->given(Proposition::lowerLetters());
+
+Provides a stream of lowercase letters.
+
 ## String generator overview
 
 ### Char generators
