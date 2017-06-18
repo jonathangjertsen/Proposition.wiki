@@ -40,4 +40,5 @@ Welcome to the Proposition wiki!
 
 * [[Proposition::anything()]]
 * [[Proposition::combine()]]
+* [[Proposition::weightedCombine()]]
 * [[Proposition::reshuffle()]]
