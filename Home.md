@@ -24,7 +24,7 @@ Welcome to the Proposition wiki!
 * [[Proposition::garbage()]]
 * [[Proposition::accidents()]]
 * [[Proposition::evilStrings()]]
-* Char and string generators
+* [[String generator overview|Char and string generators]]
   * [[Proposition::chars()]] and [[Proposition::asciiStrings()]]
   * [[Proposition::unicodeChars()]] and [[Proposition::unicodeStrings()]]
   * [[Proposition::letters()]] and [[Proposition::letterStrings()]]
