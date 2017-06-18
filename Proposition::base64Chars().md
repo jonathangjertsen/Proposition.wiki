@@ -1,3 +1,9 @@
+## Syntax
+
+    $proposition->given(Proposition::base64Chars($url_variant= false));
+
+Provides a stream of base 64 chars. If `$url_variant` is true, the numbers 10-15 are represented as a-f, otherwise they are represented as A-F.
+
 ## String generator overview
 
 ### Char generators
