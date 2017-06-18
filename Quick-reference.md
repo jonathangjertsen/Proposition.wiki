@@ -1,6 +1,6 @@
 Include the library:
 
-    use \jonathrg\Proposition;
+    use Proposition\Proposition;
 
 Create a new Proposition object:
 
