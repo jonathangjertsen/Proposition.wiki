@@ -1,1 +1,0 @@
-Alias for [[Proposition::integerRange()]].
