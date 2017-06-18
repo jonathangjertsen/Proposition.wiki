@@ -1,3 +1,9 @@
+## Syntax
+
+    $proposition->given(Proposition::letterStrings($max_len);
+
+Provides a stream of letter strings with random case up to a length of `$max_len`. 
+
 ## String generator overview
 
 ### Char generators
