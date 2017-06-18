@@ -1,4 +1,4 @@
-Syntax:
+## Syntax
 
     $proposition->given(array|Generator ...$generators);
 
