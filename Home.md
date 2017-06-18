@@ -10,22 +10,15 @@ Welcome to the Proposition wiki!
 * [[Proposition::call()]]
 
 ## Generators covering common use-cases
+### [[Number generators]]
+  * [[Proposition::integers()]] (or the alias [[Proposition::ints()]])
+  * [[Proposition::integerRange()]] (or the alias [[Proposition::intRange()]])
+  * [[Proposition::everyInteger()]] (or the alias [[Proposition::everyInt()]])
+  * [[Proposition::floats()]]
+  * [[Proposition::floatRange()]]
+  * [[Proposition::bools()]]
 
-* [[Proposition::integers()]] (or the alias [[Proposition::ints()]])
-* [[Proposition::integerRange()]] (or the alias [[Proposition::intRange()]])
-* [[Proposition::everyInteger()]] (or the alias [[Proposition::everyInt()]])
-* [[Proposition::floats()]]
-* [[Proposition::floatRange()]]
-* [[Proposition::arrays()]]
-* [[Proposition::fixedLengthArrays()]]
-* [[Proposition::arraySchema()]]
-* [[Proposition::stream()]]
-* [[Proposition::bools()]]
-* [[Proposition::chooseFrom()]]
-* [[Proposition::garbage()]]
-* [[Proposition::accidents()]]
-* [[Proposition::evilStrings()]]
-* [[Char and string generators|String generator overview]]
+### [[Char and string generators|String generator overview]]
   * [[Proposition::chars()]] and [[Proposition::asciiStrings()]]
   * [[Proposition::unicodeChars()]] and [[Proposition::unicodeStrings()]]
   * [[Proposition::letters()]] and [[Proposition::letterStrings()]]
@@ -36,10 +29,25 @@ Welcome to the Proposition wiki!
   * [[Proposition::hexChars()]] and [[Proposition::hexStrings()]]
   * [[Proposition::base64Chars()]] and [[Proposition::base64Strings()]]
   * [[Proposition::charsFromCharset()]] and [[Proposition::stringsFromCharset()]]
+### [[Array generators]]
+  * [[Proposition::arrays()]]
+  * [[Proposition::fixedLengthArrays()]]
+  * [[Proposition::arraySchema()]]
+### [[Generate values from an array]]
+  * [[Proposition::chooseFrom()]]
+  * [[Proposition::cycleThrough()]]
+### [[Customized generators]]
+  * [[Proposition::stream()]]
+  * [[Proposition::combine()]]
+  * [[Proposition::weightedCombine()]]
+  * [[Proposition::reshuffle()]]
+### [[Stress testing]]
+  * [[Proposition::anything()]]
+  * [[Proposition::accidents()]]
+  * [[Proposition::garbage()]]
+  * [[Proposition::evilStrings()]]
 
-## Meta-generators
 
-* [[Proposition::anything()]]
-* [[Proposition::combine()]]
-* [[Proposition::weightedCombine()]]
-* [[Proposition::reshuffle()]]
+
+
+
